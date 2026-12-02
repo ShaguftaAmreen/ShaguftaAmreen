@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @ShaguftaAmreen
 - 👀 I’m interested in Web development
-- 🌱 FrontEndDeveloper
+- 🌱 Fullstack developer
 - 📫 How to reach me shaguftaamreen523@gmail.com
 - LinkedIn  https://www.linkedin.com/in/shagufta-amreen-0922b5283/
 
